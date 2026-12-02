@@ -1,104 +1,61 @@
+<h1 align="center">Abbas Hajizadeh</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:4f46e5&height=170&section=header&text=Abbas%20Hajizadeh&fontSize=40&fontColor=e6edf3&fontAlignY=38&desc=backend%20%C2%B7%20automation%20%C2%B7%20bots&descSize=15&descAlignY=58" alt="Abbas Hajizadeh" width="100%" />
+  Python &amp; TypeScript developer. Backends, bots, automation, and the occasional computer vision problem.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1400&color=8B9CF7&center=true&vCenter=true&width=560&lines=I+build+Django+backends+and+Telegram+bots.;I+automate+the+boring+parts.;Currently+shipping+Android+apps+with+Expo." alt="typing intro" />
+  <a href="https://t.me/A_hz81"><img src="https://img.shields.io/badge/Telegram-A__hz81-161b22?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
+  <a href="https://www.instagram.com/abbas_hz81"><img src="https://img.shields.io/badge/Instagram-abbas__hz81-161b22?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://parscoders.com/resume/751333/abbas_hz"><img src="https://img.shields.io/badge/ParsCoders-resume-161b22?style=flat-square" alt="ParsCoders" /></a>
+  <img src="https://img.shields.io/badge/Lamerd%20%C2%B7%20Shiraz-Iran-161b22?style=flat-square" alt="Location" />
 </p>
 
-<p align="center">
-  <a href="https://parscoders.com/resume/751333/abbas_hz"><img src="https://img.shields.io/badge/ParsCoders-10%2F10%20%C2%B7%203%20projects-4f46e5?style=flat-square" alt="ParsCoders" /></a>
-  <a href="https://www.instagram.com/abbashz_ir"><img src="https://img.shields.io/badge/Instagram-abbashz__ir-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <img src="https://komarev.com/ghpvc/?username=hzabbas&color=4f46e5&style=flat-square&label=views" alt="views" />
-</p>
-
----
-
-Hey, I'm Abbas. I write mostly Python: Django/DRF backends, Telegram bots, and scrapers that do the clicking so nobody else has to. I started on the front-end side (that's what half the old repos here are), so I still enjoy wiring a clean UI to an API.
-
-Lately I've been building things I actually use myself: an offline finance app for my phone, a music sorter for my desktop, and a bot that downloads and tags tracks from half the internet.
-
-```text
-now     ->  DARINO v3, Android app (Expo + Kotlin SMS module)
-stack   ->  Python, Django/DRF, PostgreSQL, Redis, Docker, Linux
-also    ->  JavaScript / TypeScript, React Native, a bit of computer vision
-open to ->  freelance backend, bot and automation work
-```
-
-### Things I've built
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/hzabbas/DARINO">DARINO · دارینو</a></h4>
-      Offline personal finance for Persian users. Reads SMS from 20+ Iranian banks, converts rials to tomans, spots transfers between your own cards, full Jalali calendar. No data leaves the phone.
-      <br /><br />
-      <code>TypeScript</code> <code>Expo</code> <code>Kotlin</code> <code>SQLite</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/hzabbas/privacy-auto-anonymizer">Privacy Auto-Anonymizer</a></h4>
-      My capstone. Finds faces, plates and ID text in photos and scanned documents, then masks them in the browser, so the redacted image is never produced on the server.
-      <br /><br />
-      <code>Django</code> <code>YOLOv8</code> <code>EasyOCR</code> <code>Canvas</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/hzabbas/NavaTag">NavaTag</a></h4>
-      Telegram bot that pulls audio from YouTube, Instagram, SoundCloud, Spotify and TikTok, and lets you edit tags and cover art before sending it back. Has an admin panel, broadcasts and anti-spam.
-      <br /><br />
-      <code>python-telegram-bot</code> <code>yt-dlp</code> <code>SQLAlchemy</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/hzabbas/AuraDeck">AuraDeck</a></h4>
-      Local audio player and folder sorter for Windows. Drag in a messy folder, catch the duplicates, sort everything from the keyboard with undo.
-      <br /><br />
-      <code>PySide6</code> <code>mutagen</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/hzabbas/graph-search-ai">Graph Search Visualizer</a></h4>
-      DFS, BFS, UCS and A* running side by side on random graphs, step by step, with cost and visited-node counts.
-      <br /><br />
-      <code>Streamlit</code> <code>Matplotlib</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/hzabbas/JSSP-Genetic-Algorithm">JSSP Genetic Algorithm</a></h4>
-      Job shop scheduling with a genetic algorithm: tournament selection, job-based crossover, minimizing makespan.
-      <br /><br />
-      <code>Python</code>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>Smaller stuff</b></summary>
 <br />
 
-- [pwned-password-checker](https://github.com/hzabbas/pwned-password-checker): checks a password against Have I Been Pwned without ever sending it
-- [Adaptive-Quadrature](https://hzabbas.github.io/Adaptive-Quadrature/): Simpson-based adaptive integration, plotted live
-- [Needle-buffon](https://github.com/hzabbas/Needle-buffon): Buffon's needle estimating π in the browser
-- [Weather-App-mini-project](https://github.com/hzabbas/Weather-App-mini-project), [Glassmorphism-Login-Form](https://github.com/hzabbas/Glassmorphism-Login-Form), [McDonald-s](https://github.com/hzabbas/McDonald-s): early front-end practice
+I studied Computer Science at Shahid Bahonar University of Kerman. Most of what I write is Python: Django services, Telegram bots, scrapers and small tools that remove manual work. On the other side I've shipped an Expo app with a native Kotlin module, a PySide6 desktop player, and a fair amount of plain HTML/CSS/JS from the days I was mostly doing front-end.
+
+I care about software that respects the person using it. A few of the projects below are built around that idea: data stays on the device, redaction happens in the browser, nothing is stored that doesn't need to be.
+
+## Selected work
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [**DARINO**](https://github.com/hzabbas/DARINO) | Offline personal finance app for Android. Parses SMS from 20+ Iranian banks, pairs transfers between your own cards, Jalali calendar, RTL throughout. | TypeScript · Expo · Kotlin · SQLite |
+| [**Privacy Auto-Anonymizer**](https://github.com/hzabbas/privacy-auto-anonymizer) | Detects faces, plates and identity text in photos and scanned documents; masking is done client-side on a canvas, so the clean image never exists on the server. | Django · YOLOv8 · EasyOCR / PaddleOCR / docTR · OpenCV |
+| [**NavaTag**](https://github.com/hzabbas/NavaTag) | Telegram bot that fetches audio from YouTube, SoundCloud, Spotify, Instagram and TikTok, then lets you edit tags and artwork. Admin panel, channel lock, broadcast, rate limiting. | python-telegram-bot · yt-dlp · SQLAlchemy |
+| [**AuraDeck**](https://github.com/hzabbas/AuraDeck) | Windows audio player and folder sorter. Threaded library scan, duplicate detection by content fingerprint, keyboard-driven sorting with undo. | PySide6 · QtMultimedia · mutagen |
+| [**graph-search-ai**](https://github.com/hzabbas/graph-search-ai) | Step-by-step comparison of DFS, BFS, UCS and A* on generated graphs. | Python · Streamlit |
+| [**JSSP-Genetic-Algorithm**](https://github.com/hzabbas/JSSP-Genetic-Algorithm) | Job shop scheduling solved with a genetic algorithm, minimizing makespan. | Python |
+
+<details>
+<summary>Smaller and older repos</summary>
+<br />
+
+[pwned-password-checker](https://github.com/hzabbas/pwned-password-checker) (k-anonymity lookup against HIBP) ·
+[Adaptive-Quadrature](https://hzabbas.github.io/Adaptive-Quadrature/) (adaptive Simpson, plotted) ·
+[Needle-buffon](https://github.com/hzabbas/Needle-buffon) (Monte Carlo estimate of π) ·
+[Weather-App-mini-project](https://github.com/hzabbas/Weather-App-mini-project) ·
+[Glassmorphism-Login-Form](https://github.com/hzabbas/Glassmorphism-Login-Form) ·
+[McDonald-s](https://github.com/hzabbas/McDonald-s) ·
+[Simple-Ticket-Sales-Page](https://github.com/hzabbas/Simple-Ticket-Sales-Page)
 
 </details>
 
-### Tools
+## What I work with
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,django,js,ts,react,nodejs,postgres,redis,mysql,docker,linux,git&perline=12" alt="tools" />
-</p>
+| | |
+| :-- | :-- |
+| **Backend** | Python, Django / DRF, Node.js, Express, WebSockets, REST APIs |
+| **Data** | PostgreSQL, MySQL, SQLite, Redis, SQLAlchemy |
+| **Bots &amp; automation** | python-telegram-bot, Pyrogram, MTProto, Selenium, Scrapy, yt-dlp |
+| **Vision** | YOLOv8, EasyOCR, PaddleOCR, docTR, OpenCV preprocessing |
+| **Apps** | React Native / Expo, Kotlin native modules, PySide6 |
+| **Frontend** | JavaScript, TypeScript, HTML, CSS, Tailwind, Canvas |
+| **Tooling** | Git, Docker, Linux servers, GitHub Actions |
 
-### Activity
+<br />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hzabbas&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+  <sub>Open to freelance work on backends, bots and automation. Telegram is the fastest way to reach me.</sub>
 </p>
-
----
-
-<p align="center">
-  Got a bot or a backend that needs building? Find me on <a href="https://parscoders.com/resume/751333/abbas_hz">ParsCoders</a>.
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:0d1117&height=90&section=footer" width="100%" />
